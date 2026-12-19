@@ -1,15 +1,15 @@
 {
   "bitcoin": {
-    "confirmedLabel": "轻微偏多",
-    "pendingLabel": "轻微偏空",
+    "confirmedLabel": "轻微偏空",
+    "pendingLabel": null,
     "score": -1,
-    "checkedAt": "2026-12-19T17:30:27.064Z"
+    "checkedAt": "2026-12-19T20:55:38.567Z"
   },
   "ethereum": {
     "confirmedLabel": "轻微偏空",
     "pendingLabel": null,
     "score": -1,
-    "checkedAt": "2026-12-19T17:30:27.064Z"
+    "checkedAt": "2026-12-19T20:55:38.567Z"
   },
   "solana": {
     "confirmedLabel": "轻微偏多",
