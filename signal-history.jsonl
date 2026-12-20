@@ -2002,3 +2002,7 @@
 {"t":"2026-12-20T03:52:17.644Z","coin":"ethereum","price":1545.3841953809995,"score":-1,"rawLabel":"轻微偏空","confirmedLabel":"轻微偏空","notified":false}
 {"t":"2026-12-20T03:52:17.644Z","coin":"solana","price":59.329495248522385,"score":-1,"rawLabel":"轻微偏空","confirmedLabel":"轻微偏多","notified":false}
 {"t":"2026-12-20T03:52:17.644Z","coin":"dogecoin","price":0.04925537807241308,"score":-1,"rawLabel":"轻微偏空","confirmedLabel":"轻微偏多","notified":false}
+{"t":"2026-12-20T09:56:27.373Z","coin":"bitcoin","price":46496.56541060963,"score":0,"rawLabel":"中性观望","confirmedLabel":"中性观望","notified":true}
+{"t":"2026-12-20T09:56:27.373Z","coin":"ethereum","price":1550.2075936065696,"score":1,"rawLabel":"轻微偏多","confirmedLabel":"轻微偏空","notified":false}
+{"t":"2026-12-20T09:56:27.373Z","coin":"solana","price":59.70935221425054,"score":0,"rawLabel":"中性观望","confirmedLabel":"轻微偏多","notified":false}
+{"t":"2026-12-20T09:56:27.373Z","coin":"dogecoin","price":0.050137173150731726,"score":1,"rawLabel":"轻微偏多","confirmedLabel":"轻微偏多","notified":false}
