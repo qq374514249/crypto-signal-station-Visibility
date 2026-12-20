@@ -1,26 +1,26 @@
 {
   "bitcoin": {
     "confirmedLabel": "中性观望",
-    "pendingLabel": null,
-    "score": 0,
-    "checkedAt": "2026-12-20T09:56:27.373Z"
+    "pendingLabel": "轻微偏空",
+    "score": -1,
+    "checkedAt": "2026-12-20T15:35:28.121Z"
   },
   "ethereum": {
     "confirmedLabel": "轻微偏空",
-    "pendingLabel": "轻微偏多",
-    "score": 1,
-    "checkedAt": "2026-12-20T09:56:27.373Z"
+    "pendingLabel": null,
+    "score": -1,
+    "checkedAt": "2026-12-20T15:35:28.121Z"
   },
   "solana": {
     "confirmedLabel": "轻微偏多",
-    "pendingLabel": "中性观望",
-    "score": 0,
-    "checkedAt": "2026-12-20T09:56:27.373Z"
+    "pendingLabel": null,
+    "score": 1,
+    "checkedAt": "2026-12-20T15:35:28.121Z"
   },
   "dogecoin": {
     "confirmedLabel": "轻微偏多",
-    "pendingLabel": null,
-    "score": 1,
-    "checkedAt": "2026-12-20T09:56:27.373Z"
+    "pendingLabel": "轻微偏空",
+    "score": -1,
+    "checkedAt": "2026-12-20T15:35:28.121Z"
   }
 }
