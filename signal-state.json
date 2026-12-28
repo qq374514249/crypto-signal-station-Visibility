@@ -1,26 +1,26 @@
 {
   "bitcoin": {
-    "confirmedLabel": "偏多 · 关注入场时机",
-    "pendingLabel": "中性观望",
+    "confirmedLabel": "中性观望",
+    "pendingLabel": null,
     "score": 0,
-    "checkedAt": "2026-12-28T01:28:58.873Z"
+    "checkedAt": "2026-12-28T08:45:19.037Z"
   },
   "ethereum": {
     "confirmedLabel": "轻微偏空",
-    "pendingLabel": null,
-    "score": -1,
-    "checkedAt": "2026-12-28T01:28:58.873Z"
+    "pendingLabel": "中性观望",
+    "score": 0,
+    "checkedAt": "2026-12-28T08:45:19.037Z"
   },
   "solana": {
     "confirmedLabel": "轻微偏多",
-    "pendingLabel": "轻微偏空",
-    "score": -1,
-    "checkedAt": "2026-12-28T01:28:58.873Z"
+    "pendingLabel": "中性观望",
+    "score": 0,
+    "checkedAt": "2026-12-28T08:45:19.037Z"
   },
   "dogecoin": {
     "confirmedLabel": "轻微偏多",
-    "pendingLabel": "轻微偏空",
-    "score": -1,
-    "checkedAt": "2026-12-28T01:28:58.873Z"
+    "pendingLabel": "中性观望",
+    "score": 0,
+    "checkedAt": "2026-12-28T08:45:19.037Z"
   }
 }
